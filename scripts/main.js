@@ -36,7 +36,8 @@ const games = [
     { id: "s-oceania", url: "https://www.sporcle.com/games/g/oceania" },
     { id: "s-world", url: "https://www.sporcle.com/games/g/world" },
     { id: "s-us", url: "https://www.sporcle.com/games/g/states" },
-    { id: "s-find-us", url: "https://www.sporcle.com/games/Matt/find_the_states" }
+    { id: "s-find-us", url: "https://www.sporcle.com/games/Matt/find_the_states" },
+    { id: "games-like-krillion", url: "https://gameslikekrillion.me/" }
 ];
 
 games.forEach((game) => {
